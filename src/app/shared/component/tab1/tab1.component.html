@@ -1,0 +1,67 @@
+<ul class="nav nav-pills mt-5 ml-5">
+    <li class="nav-item">
+        <a class="nav-link" href="javascript:;"[ngClass]="{active:Selectedskill.toLowerCase().includes('HTML')}" 
+        (click)="ontabchange('html')"
+        >Html</a>
+    </li>
+
+    <li class="nav-item">
+        <a class="nav-link" href="javascript:;"[ngClass]="{active:Selectedskill.toLowerCase().includes('css')}" 
+        (click)="ontabchange('css')"
+        >Css</a>
+    </li>
+
+    <li class="nav-item">
+        <a class="nav-link" href="javascript:;"[ngClass]="{active:Selectedskill.toLowerCase().includes('node')}" 
+        (click)="ontabchange('node')"
+        >Node</a>
+    </li>
+
+    <li class="nav-item">
+        <a class="nav-link" href="javascript:;"[ngClass]="{active:Selectedskill.toLowerCase().includes('angular')}" 
+        (click)="ontabchange('angular')"
+        >Angular</a>
+    </li>
+</ul>
+
+<div class="container mt-4">
+    <div class="card " *ngIf="Selectedskill.toLowerCase().includes('html')">
+        <div class="card-body">
+         <strong>HTML</strong><p><li>Powerful engine with high speed performance</li>
+  <li>Modern design with stylish exterior look</li>
+  <li>Comfortable interior with advanced features</li>
+  <li>Good fuel efficiency and smooth driving experience</li>
+  <li>Equipped with latest safety technologies</li></p>
+        </div>
+    </div>
+
+    <div class="card " *ngIf="Selectedskill.toLowerCase().includes('css')">
+        <div class="card-body">
+         <strong>Css</strong><p><li>Used for styling and designing web pages</li>
+<li>Controls layout, colors, and fonts</li>
+<li>Makes websites responsive and attractive</li>
+<li>Supports animations and transitions</li>
+<li>Works with HTML to improve UI/UX</li></p>
+        </div>
+    </div>
+
+    <div class="card " *ngIf="Selectedskill.toLowerCase().includes('node')">
+        <div class="card-body">
+         <strong>Node</strong><p><li>Used to build fast and scalable server-side applications</li>
+<li>Based on JavaScript runtime (runs outside the browser)</li>
+<li>Non-blocking and event-driven architecture</li>
+<li>Handles multiple requests efficiently</li>
+<li>Widely used for APIs and backend development</li></p>
+        </div>
+    </div>
+
+    <div class="card " *ngIf="Selectedskill.toLowerCase().includes('angular')">
+        <div class="card-body">
+         <strong>Angular</strong><p><li>Framework used to build dynamic web applications</li>
+<li>Based on TypeScript for better structure and scalability</li>
+<li>Uses component-based architecture</li>
+<li>Supports two-way data binding</li>
+<li>Provides powerful features like routing and dependency injection</li></p>
+        </div>
+    </div>
+</div>

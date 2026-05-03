@@ -1,0 +1,45 @@
+<ul class="nav nav-pills mb-3 mt-4">
+    <li class="nav-item">
+        <a href="javascript:;"[ngClass]="{active:Selectedskill.toLowerCase().includes('angular')}"
+        class="nav-link"
+        (click)="ontabchange('angular')"
+        >Angular</a>
+    </li>
+
+    <li class="nav-item">
+        <a href="javascript:;"[ngClass]="{active:Selectedskill.toLowerCase().includes('javascript1')}"
+        class="nav-link"
+        (click)="ontabchange('javascript1')"
+        >Javascript</a>
+    </li>
+
+    <li class="nav-item">
+        <a href="javascript:;"[ngClass]="{active:Selectedskill.toLowerCase().includes('typescript')}"
+        class="nav-link"
+        (click)="ontabchange('typescript')"
+        >Typescript</a>
+    </li>
+
+    <li class="nav-item">
+        <a href="javascript:;"[ngClass]="{active:Selectedskill.toLowerCase().includes('express')}"
+        class="nav-link"
+        (click)="ontabchange('express')"
+        >Express</a>
+    </li>
+</ul>
+
+<ng-container [ngSwitch]="Selectedskill" >
+    <p  *ngSwitchCase="'angular'" class="alert alert-info">
+        <strong>Angular</strong>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint, nesciunt?
+    </p>
+    <p  *ngSwitchCase="'javascript1'" class="alert alert-info">
+        <strong>JavaScript</strong>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint, nesciunt?
+    </p>
+    <p  *ngSwitchCase="'typescript'" class="alert alert-info">
+        <strong>TypeScript</strong>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint, nesciunt?
+    </p>
+    <p  *ngSwitchCase="'express'" class="alert alert-info">
+        <strong>Express</strong>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint, nesciunt?
+    </p>
+
+</ng-container>

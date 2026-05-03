@@ -1,0 +1,21 @@
+
+
+<ul class="nav nav-pills">
+    <li class="nav-item" *ngFor="let tab of tabsArr">
+        <a href="javascript:;" class="nav-link"
+        [class.active]="Selectedskill === tab.frameWorkName"
+        (click)="Selectedskill=tab.frameWorkName"
+        > {{tab.frameWorkName}} </a>
+
+    </li>
+</ul>
+
+
+<ng-container [ngSwitch]="Selectedskill">
+    <div *ngFor="let tab of tabsArr">
+        <p class="alert alert-primary" *ngSwitchCase="tab.frameWorkName">
+            <strong [innerHTML]="tab.tabContent"></strong>
+        </p>
+    </div>
+
+</ng-container>

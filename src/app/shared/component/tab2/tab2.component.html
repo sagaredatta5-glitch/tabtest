@@ -1,0 +1,21 @@
+<ul class="nav nav-pills mt-5 ml-5">
+    <li class="nav-item" *ngFor="let tab of tabsArr">
+        <a href="javascript:;" 
+        [ngClass]="{active:Selectedskill.toLowerCase().includes(tab.frameWorkName)}"
+        class="nav-link"
+        (click)="ontabchange(tab.frameWorkName)"
+        > {{tab.tabTitle}}</a>
+    </li>
+</ul>
+
+<div class="card ">
+    <ng-container *ngFor="let tab of tabsArr">
+        <div class="card-body mt-4"
+        [innerHTML]="tab.tabContent"
+        *ngIf="Selectedskill.toLowerCase().includes(tab.frameWorkName)"
+        >
+
+        </div>
+
+    </ng-container>
+</div>
